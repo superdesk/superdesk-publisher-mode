@@ -9,27 +9,69 @@
         "items": [
             {
                 "is_active": true,
-                "name": "FIXME1",
-                "qcode": "f1",
-                "subject": "",
-                "translations": {
-                    "name": {
-                        "fr": "FIXME1-fr",
-                        "es": "FIXME1-es"
-                    }
-                }
+                "name": "News",
+                "qcode": "news",
+                "subject": ""
             },
             {
                 "is_active": true,
-                "name": "FIXME2",
-                "qcode": "f2",
-                "subject": "",
-                "translations": {
-                    "name": {
-                        "fr": "FIXME2-fr",
-                        "es": "FIXME2-es"
-                    }
-                }
+                "name": "Business",
+                "qcode": "business",
+                "subject": ""
+            },
+            {
+                "is_active": true,
+                "name": "Sports",
+                "qcode": "sports",
+                "subject": ""
+            },
+            {
+                "is_active": true,
+                "name": "Entertainment",
+                "qcode": "entertainment",
+                "subject": ""
+            },
+            {
+                "is_active": true,
+                "name": "Lifestyle",
+                "qcode": "lifestyle",
+                "subject": ""
+            },
+            {
+                "is_active": true,
+                "name": "Opinion",
+                "qcode": "opinion",
+                "subject": ""
+            },
+            {
+                "is_active": true,
+                "name": "Diaspora",
+                "qcode": "diaspora",
+                "subject": ""
+            },
+            {
+                "is_active": true,
+                "name": "Education",
+                "qcode": "education",
+                "subject": ""
+            },
+            {
+                "is_active": true,
+                "name": "Health",
+                "qcode": "health",
+                "subject": ""
+            },
+            {
+                "is_active": true,
+                "name": "Politics",
+                "qcode": "politics",
+                "subject": ""
+            },
+            {
+                "is_active": true,
+                "name": "Crime & Courts",
+                "qcode": "crime_courts",
+                "subject": ""
             }
         ],
         "schema": {
@@ -63,31 +105,7 @@
         "items": [
             {
                 "is_active": true,
-                "qcode": "a"
-            },
-            {
-                "is_active": true,
-                "qcode": "e"
-            },
-            {
-                "is_active": true,
-                "qcode": "f"
-            },
-            {
-                "is_active": true,
-                "qcode": "i"
-            },
-            {
-                "is_active": true,
-                "qcode": "s"
-            },
-            {
-                "is_active": true,
-                "qcode": "t"
-            },
-            {
-                "is_active": true,
-                "qcode": "v"
+                "qcode": "news"
             }
         ],
         "schema": {
@@ -105,28 +123,8 @@
         },
         "items": [
             {
-                "name": "Nederlands",
-                "qcode": "nl",
-                "is_active": true
-            },
-            {
-                "name": "Français",
-                "qcode": "fr",
-                "is_active": true
-            },
-            {
                 "name": "English",
                 "qcode": "en",
-                "is_active": true
-            },
-            {
-                "name": "Deutsch",
-                "qcode": "de",
-                "is_active": true
-            },
-            {
-                "name": "Español",
-                "qcode": "es",
                 "is_active": true
             }
         ]
@@ -141,68 +139,8 @@
         "items": [
             {
                 "is_active": true,
-                "name": "Article (news)",
+                "name": "News",
                 "qcode": "Article"
-            },
-            {
-                "is_active": true,
-                "name": "Sidebar",
-                "qcode": "Sidebar"
-            },
-            {
-                "is_active": true,
-                "name": "Factbox",
-                "qcode": "Factbox"
-            },
-            {
-                "is_active": true,
-                "name": "Feature",
-                "qcode": "Feature"
-            },
-            {
-                "is_active": true,
-                "name": "Newsfeature",
-                "qcode": "Newsfeature"
-            },
-            {
-                "is_active": true,
-                "name": "Backgrounder",
-                "qcode": "Backgrounder"
-            },
-            {
-                "is_active": true,
-                "name": "Opinion",
-                "qcode": "Opinion"
-            },
-            {
-                "is_active": true,
-                "name": "View (incl parly sketch)",
-                "qcode": "View"
-            },
-            {
-                "is_active": true,
-                "name": "Modular",
-                "qcode": "Modular"
-            },
-            {
-                "is_active": true,
-                "name": "Broadcast Script",
-                "qcode": "Broadcast Script"
-            },
-            {
-                "is_active": true,
-                "name": "Briefs",
-                "qcode": "Briefs"
-            },
-            {
-                "is_active": true,
-                "name": "Colour piece",
-                "qcode": "Colour piece"
-            },
-            {
-                "is_active": true,
-                "name": "Obituary",
-                "qcode": "Obituary"
             },
             {
                 "is_active": true,
@@ -211,13 +149,8 @@
             },
             {
                 "is_active": true,
-                "name": "Timeline",
-                "qcode": "Timeline"
-            },
-            {
-                "is_active": true,
-                "name": "Chronology",
-                "qcode": "Chronology"
+                "name": "Feature",
+                "qcode": "Feature"
             },
             {
                 "is_active": true,
@@ -226,23 +159,8 @@
             },
             {
                 "is_active": true,
-                "name": "Results (sport)",
-                "qcode": "Results (sport)"
-            },
-            {
-                "is_active": true,
-                "name": "Market Open",
-                "qcode": "Market Open"
-            },
-            {
-                "is_active": true,
-                "name": "Market Close",
-                "qcode": "Market Close"
-            },
-            {
-                "is_active": true,
-                "name": "Market Report",
-                "qcode": "Market Report"
+                "name": "Opinion",
+                "qcode": "Opinion"
             },
             {
                 "is_active": true,
@@ -251,8 +169,18 @@
             },
             {
                 "is_active": true,
-                "name": "Preview",
-                "qcode": "Preview"
+                "name": "Live Blog",
+                "qcode": "Live Blog"
+            },
+            {
+                "is_active": true,
+                "name": "Explainer",
+                "qcode": "Explainer"
+            },
+            {
+                "is_active": true,
+                "name": "Broadcast Script",
+                "qcode": "Broadcast Script"
             }
         ],
         "schema": {
@@ -502,9 +430,21 @@
         "items": [
             {
                 "is_active": true,
-                "name": "FIXME",
-                "width": 800,
-                "height": 600
+                "name": "16-9",
+                "width": 1280,
+                "height": 720
+            },
+            {
+                "is_active": true,
+                "name": "1-1",
+                "width": 1080,
+                "height": 1080
+            },
+            {
+                "is_active": true,
+                "name": "4-5",
+                "width": 1080,
+                "height": 1350
             }
         ],
         "schema": {
@@ -562,8 +502,33 @@
         "items": [
             {
                 "is_active": true,
-                "name": "NSW",
-                "qcode": "NSW"
+                "name": "Jamaica",
+                "qcode": "JM"
+            },
+            {
+                "is_active": true,
+                "name": "Caribbean / CARICOM",
+                "qcode": "caribbean"
+            },
+            {
+                "is_active": true,
+                "name": "USA",
+                "qcode": "US"
+            },
+            {
+                "is_active": true,
+                "name": "UK",
+                "qcode": "GB"
+            },
+            {
+                "is_active": true,
+                "name": "Canada",
+                "qcode": "CA"
+            },
+            {
+                "is_active": true,
+                "name": "International",
+                "qcode": "international"
             }
         ],
         "schema": {
@@ -640,6 +605,46 @@
                 "is_active": true,
                 "name": "Writer",
                 "qcode": "writer"
+            },
+            {
+                "is_active": true,
+                "name": "Reporter",
+                "qcode": "reporter"
+            },
+            {
+                "is_active": true,
+                "name": "Sub-editor",
+                "qcode": "sub_editor"
+            },
+            {
+                "is_active": true,
+                "name": "Photographer",
+                "qcode": "photographer"
+            },
+            {
+                "is_active": true,
+                "name": "Videographer",
+                "qcode": "videographer"
+            },
+            {
+                "is_active": true,
+                "name": "Producer",
+                "qcode": "producer"
+            },
+            {
+                "is_active": true,
+                "name": "Anchor",
+                "qcode": "anchor"
+            },
+            {
+                "is_active": true,
+                "name": "Presenter",
+                "qcode": "presenter"
+            },
+            {
+                "is_active": true,
+                "name": "Columnist",
+                "qcode": "columnist"
             }
         ],
         "schema": {
@@ -740,6 +745,46 @@
                 "is_active": true,
                 "name": "Spokesman",
                 "qcode": "spokesman"
+            },
+            {
+                "is_active": true,
+                "name": "Reporter",
+                "qcode": "reporter"
+            },
+            {
+                "is_active": true,
+                "name": "Sub-editor",
+                "qcode": "sub_editor"
+            },
+            {
+                "is_active": true,
+                "name": "Photographer",
+                "qcode": "photographer"
+            },
+            {
+                "is_active": true,
+                "name": "Videographer",
+                "qcode": "videographer"
+            },
+            {
+                "is_active": true,
+                "name": "Producer",
+                "qcode": "producer"
+            },
+            {
+                "is_active": true,
+                "name": "Anchor",
+                "qcode": "anchor"
+            },
+            {
+                "is_active": true,
+                "name": "Presenter",
+                "qcode": "presenter"
+            },
+            {
+                "is_active": true,
+                "name": "Columnist",
+                "qcode": "columnist"
             }
         ],
         "schema": {
@@ -2091,298 +2136,33 @@
         "items": [
             {
                 "is_active": true,
-                "name": "Alabama",
-                "qcode": "AL"
+                "name": "Jamaica",
+                "qcode": "JM"
             },
             {
                 "is_active": true,
-                "name": "Alaska",
-                "qcode": "AK"
+                "name": "Caribbean / CARICOM",
+                "qcode": "caribbean"
             },
             {
                 "is_active": true,
-                "name": "American Samoa",
-                "qcode": "AS"
+                "name": "USA",
+                "qcode": "US"
             },
             {
                 "is_active": true,
-                "name": "Arizona",
-                "qcode": "AZ"
+                "name": "UK",
+                "qcode": "GB"
             },
             {
                 "is_active": true,
-                "name": "Arkansas",
-                "qcode": "AR"
-            },
-            {
-                "is_active": true,
-                "name": "California",
+                "name": "Canada",
                 "qcode": "CA"
             },
             {
                 "is_active": true,
-                "name": "Colorado",
-                "qcode": "CO"
-            },
-            {
-                "is_active": true,
-                "name": "Connecticut",
-                "qcode": "CT"
-            },
-            {
-                "is_active": true,
-                "name": "Delaware",
-                "qcode": "DE"
-            },
-            {
-                "is_active": true,
-                "name": "District Of Columbia",
-                "qcode": "DC"
-            },
-            {
-                "is_active": true,
-                "name": "Federated States Of Micronesia",
-                "qcode": "FM"
-            },
-            {
-                "is_active": true,
-                "name": "Florida",
-                "qcode": "FL"
-            },
-            {
-                "is_active": true,
-                "name": "Georgia",
-                "qcode": "GA"
-            },
-            {
-                "is_active": true,
-                "name": "Guam",
-                "qcode": "GU"
-            },
-            {
-                "is_active": true,
-                "name": "Hawaii",
-                "qcode": "HI"
-            },
-            {
-                "is_active": true,
-                "name": "Idaho",
-                "qcode": "ID"
-            },
-            {
-                "is_active": true,
-                "name": "Illinois",
-                "qcode": "IL"
-            },
-            {
-                "is_active": true,
-                "name": "Indiana",
-                "qcode": "IN"
-            },
-            {
-                "is_active": true,
-                "name": "Iowa",
-                "qcode": "IA"
-            },
-            {
-                "is_active": true,
-                "name": "Kansas",
-                "qcode": "KS"
-            },
-            {
-                "is_active": true,
-                "name": "Kentucky",
-                "qcode": "KY"
-            },
-            {
-                "is_active": true,
-                "name": "Louisiana",
-                "qcode": "LA"
-            },
-            {
-                "is_active": true,
-                "name": "Maine",
-                "qcode": "ME"
-            },
-            {
-                "is_active": true,
-                "name": "Marshall Islands",
-                "qcode": "MH"
-            },
-            {
-                "is_active": true,
-                "name": "Maryland",
-                "qcode": "MD"
-            },
-            {
-                "is_active": true,
-                "name": "Massachusetts",
-                "qcode": "MA"
-            },
-            {
-                "is_active": true,
-                "name": "Michigan",
-                "qcode": "MI"
-            },
-            {
-                "is_active": true,
-                "name": "Minnesota",
-                "qcode": "MN"
-            },
-            {
-                "is_active": true,
-                "name": "Mississippi",
-                "qcode": "MS"
-            },
-            {
-                "is_active": true,
-                "name": "Missouri",
-                "qcode": "MO"
-            },
-            {
-                "is_active": true,
-                "name": "Montana",
-                "qcode": "MT"
-            },
-            {
-                "is_active": true,
-                "name": "Nebraska",
-                "qcode": "NE"
-            },
-            {
-                "is_active": true,
-                "name": "Nevada",
-                "qcode": "NV"
-            },
-            {
-                "is_active": true,
-                "name": "New Hampshire",
-                "qcode": "NH"
-            },
-            {
-                "is_active": true,
-                "name": "New Jersey",
-                "qcode": "NJ"
-            },
-            {
-                "is_active": true,
-                "name": "New Mexico",
-                "qcode": "NM"
-            },
-            {
-                "is_active": true,
-                "name": "New York",
-                "qcode": "NY"
-            },
-            {
-                "is_active": true,
-                "name": "North Carolina",
-                "qcode": "NC"
-            },
-            {
-                "is_active": true,
-                "name": "North Dakota",
-                "qcode": "ND"
-            },
-            {
-                "is_active": true,
-                "name": "Northern Mariana Islands",
-                "qcode": "MP"
-            },
-            {
-                "is_active": true,
-                "name": "Ohio",
-                "qcode": "OH"
-            },
-            {
-                "is_active": true,
-                "name": "Oklahoma",
-                "qcode": "OK"
-            },
-            {
-                "is_active": true,
-                "name": "Oregon",
-                "qcode": "OR"
-            },
-            {
-                "is_active": true,
-                "name": "Palau",
-                "qcode": "PW"
-            },
-            {
-                "is_active": true,
-                "name": "Pennsylvania",
-                "qcode": "PA"
-            },
-            {
-                "is_active": true,
-                "name": "Puerto Rico",
-                "qcode": "PR"
-            },
-            {
-                "is_active": true,
-                "name": "Rhode Island",
-                "qcode": "RI"
-            },
-            {
-                "is_active": true,
-                "name": "South Carolina",
-                "qcode": "SC"
-            },
-            {
-                "is_active": true,
-                "name": "South Dakota",
-                "qcode": "SD"
-            },
-            {
-                "is_active": true,
-                "name": "Tennessee",
-                "qcode": "TN"
-            },
-            {
-                "is_active": true,
-                "name": "Texas",
-                "qcode": "TX"
-            },
-            {
-                "is_active": true,
-                "name": "Utah",
-                "qcode": "UT"
-            },
-            {
-                "is_active": true,
-                "name": "Vermont",
-                "qcode": "VT"
-            },
-            {
-                "is_active": true,
-                "name": "Virgin Islands",
-                "qcode": "VI"
-            },
-            {
-                "is_active": true,
-                "name": "Virginia",
-                "qcode": "VA"
-            },
-            {
-                "is_active": true,
-                "name": "Washington",
-                "qcode": "WA"
-            },
-            {
-                "is_active": true,
-                "name": "West Virginia",
-                "qcode": "WV"
-            },
-            {
-                "is_active": true,
-                "name": "Wisconsin",
-                "qcode": "WI"
-            },
-            {
-                "is_active": true,
-                "name": "Wyoming",
-                "qcode": "WY"
+                "name": "International",
+                "qcode": "international"
             }
         ],
         "helper_text": "The administrative state or region of an address"
@@ -2727,18 +2507,38 @@
         "items": [
             {
                 "is_active": true,
-                "name": "Sport",
+                "name": "Parliament & Government",
+                "qcode": "parliament_government"
+            },
+            {
+                "is_active": true,
+                "name": "Courts",
+                "qcode": "courts"
+            },
+            {
+                "is_active": true,
+                "name": "Business & JSE",
+                "qcode": "business_jse"
+            },
+            {
+                "is_active": true,
+                "name": "Sports Fixtures",
                 "qcode": "sport"
             },
             {
                 "is_active": true,
-                "name": "Finance",
-                "qcode": "finance"
+                "name": "Entertainment & Festivals",
+                "qcode": "entertainment"
             },
             {
                 "is_active": true,
-                "name": "Entertainment",
-                "qcode": "entertainment"
+                "name": "Diaspora",
+                "qcode": "diaspora"
+            },
+            {
+                "is_active": true,
+                "name": "School Term",
+                "qcode": "school_term"
             }
         ]
     },
@@ -2777,43 +2577,23 @@
         "items": [
             {
                 "is_active": true,
-                "name": "Uvod",
-                "qcode": "Uvod"
+                "name": "Headlines",
+                "qcode": "headlines"
             },
             {
                 "is_active": true,
-                "name": "Odjava",
-                "qcode": "Odjava"
+                "name": "Segment",
+                "qcode": "segment"
             },
             {
                 "is_active": true,
-                "name": "Hladna najava",
-                "qcode": "Hladna najava"
+                "name": "Break",
+                "qcode": "break"
             },
             {
                 "is_active": true,
-                "name": "REC",
-                "qcode": "REC"
-            },
-            {
-                "is_active": true,
-                "name": "SLIKA",
-                "qcode": "SLIKA"
-            },
-            {
-                "is_active": true,
-                "name": "PODATAK",
-                "qcode": "PODATAK"
-            },
-            {
-                "is_active": true,
-                "name": "KALENDAR",
-                "qcode": "KALENDAR"
-            },
-            {
-                "is_active": true,
-                "name": "ICUTANJEJEODGOVOR",
-                "qcode": "ICUTANJEJEODGOVOR"
+                "name": "Close",
+                "qcode": "close"
             }
         ],
         "schema": {
@@ -2839,28 +2619,33 @@
         "items": [
             {
                 "is_active": true,
-                "name": "PRLG",
-                "qcode": "PRLG"
+                "name": "Reader",
+                "qcode": "READER"
             },
             {
                 "is_active": true,
-                "name": "AACC",
-                "qcode": "AACC"
+                "name": "VO",
+                "qcode": "VO"
             },
             {
                 "is_active": true,
-                "name": "GOST",
-                "qcode": "GOST"
+                "name": "SOT",
+                "qcode": "SOT"
             },
             {
                 "is_active": true,
-                "name": "OFF",
-                "qcode": "OFF"
+                "name": "PKG",
+                "qcode": "PKG"
             },
             {
                 "is_active": true,
-                "name": "TON",
-                "qcode": "TON"
+                "name": "Live",
+                "qcode": "LIVE"
+            },
+            {
+                "is_active": true,
+                "name": "Interview",
+                "qcode": "INTV"
             }
         ],
         "schema": {
@@ -2886,18 +2671,18 @@
         "items": [
             {
                 "is_active": true,
-                "name": "POKR",
-                "qcode": "POKR"
+                "name": "B-roll",
+                "qcode": "BROLL"
             },
             {
                 "is_active": true,
-                "name": "WALL",
+                "name": "Video wall",
                 "qcode": "WALL"
             },
             {
                 "is_active": true,
-                "name": "GRAF",
-                "qcode": "GRAF"
+                "name": "Graphics",
+                "qcode": "GFX"
             }
         ],
         "schema": {
@@ -2963,18 +2748,18 @@
         "items": [
             {
                 "is_active": true,
-                "name": "K1",
-                "qcode": "K1"
+                "name": "Camera 1",
+                "qcode": "CAM1"
             },
             {
                 "is_active": true,
-                "name": "K2",
-                "qcode": "K2"
+                "name": "Camera 2",
+                "qcode": "CAM2"
             },
             {
                 "is_active": true,
-                "name": "K3",
-                "qcode": "K3"
+                "name": "Camera 3",
+                "qcode": "CAM3"
             }
         ],
         "schema": {
@@ -2991,252 +2776,73 @@
         "items": [
             {
                 "is_active": true,
-                "name": "Antwerpen",
-                "qcode": "tag4-1",
-                "parent": "tag4",
-                "translations": {
-                    "name": {
-                        "fr": "Anvers"
-                    }
-                }
+                "name": "Kingston",
+                "qcode": "kingston"
             },
             {
                 "is_active": true,
-                "name": "Antwerpen (Prov.)",
-                "qcode": "tag4",
-                "translations": {
-                    "name": {
-                        "fr": "Anvers (Prov.)"
-                    }
-                }
+                "name": "St Andrew",
+                "qcode": "st_andrew"
             },
             {
                 "is_active": true,
-                "name": "Arlon",
-                "qcode": "tag10-1",
-                "parent": "tag10",
-                "translations": {
-                    "name": {
-                        "nl": "Aarlen"
-                    }
-                }
+                "name": "St Thomas",
+                "qcode": "st_thomas"
             },
             {
                 "is_active": true,
-                "name": "Brabant wallon (Prov.)",
-                "qcode": "tag08"
+                "name": "Portland",
+                "qcode": "portland"
             },
             {
                 "is_active": true,
-                "name": "Brugge",
-                "qcode": "tag1-1",
-                "parent": "tag1"
+                "name": "St Mary",
+                "qcode": "st_mary"
             },
             {
                 "is_active": true,
-                "name": "Brussel - Bruxelles",
-                "qcode": "tag11-1",
-                "parent": "tag11"
+                "name": "St Ann",
+                "qcode": "st_ann"
             },
             {
                 "is_active": true,
-                "name": "Brussel - Bruxelles  (Prov.)",
-                "qcode": "tag11"
+                "name": "Trelawny",
+                "qcode": "trelawny"
             },
             {
                 "is_active": true,
-                "name": "Charleroi",
-                "qcode": "tag06-1",
-                "parent": "tag06"
+                "name": "St James",
+                "qcode": "st_james"
             },
             {
                 "is_active": true,
-                "name": "Dendermonde",
-                "qcode": "tag2-1",
-                "parent": "tag2"
+                "name": "Hanover",
+                "qcode": "hanover"
             },
             {
                 "is_active": true,
-                "name": "Dinant",
-                "qcode": "tag07-2",
-                "parent": "tag07"
+                "name": "Westmoreland",
+                "qcode": "westmoreland"
             },
             {
                 "is_active": true,
-                "name": "Eupen",
-                "qcode": "tag9-3",
-                "parent": "tag09"
+                "name": "St Elizabeth",
+                "qcode": "st_elizabeth"
             },
             {
                 "is_active": true,
-                "name": "Gent",
-                "qcode": "tag2-2",
-                "parent": "tag2"
+                "name": "Manchester",
+                "qcode": "manchester"
             },
             {
                 "is_active": true,
-                "name": "Hainaut (Prov.)",
-                "qcode": "tag06"
+                "name": "Clarendon",
+                "qcode": "clarendon"
             },
             {
                 "is_active": true,
-                "name": "Halle-Vilvoorde",
-                "qcode": "tag3-1",
-                "parent": "tag3"
-            },
-            {
-                "is_active": true,
-                "name": "Hasselt",
-                "qcode": "tag05-1",
-                "parent": "tag05"
-            },
-            {
-                "is_active": true,
-                "name": "Huy",
-                "qcode": "tag9-2",
-                "parent": "tag09"
-            },
-            {
-                "is_active": true,
-                "name": "Ieper",
-                "qcode": "tag1-2",
-                "parent": "tag1"
-            },
-            {
-                "is_active": true,
-                "name": "Kortrijk",
-                "qcode": "tag1-3",
-                "parent": "tag1"
-            },
-            {
-                "is_active": true,
-                "name": "Leuven",
-                "qcode": "tag3-2",
-                "parent": "tag3"
-            },
-            {
-                "is_active": true,
-                "name": "Limburg (Prov.)",
-                "qcode": "tag05"
-            },
-            {
-                "is_active": true,
-                "name": "Liège",
-                "qcode": "tag9-1",
-                "parent": "tag09"
-            },
-            {
-                "is_active": true,
-                "name": "Liège (Prov.)",
-                "qcode": "tag09"
-            },
-            {
-                "is_active": true,
-                "name": "Luxembourg (Prov.)",
-                "qcode": "tag10"
-            },
-            {
-                "is_active": true,
-                "name": "Marche-en-Famenne",
-                "qcode": "tag10-2",
-                "parent": "tag10"
-            },
-            {
-                "is_active": true,
-                "name": "Mechelen",
-                "qcode": "tag4-2",
-                "parent": "tag4"
-            },
-            {
-                "is_active": true,
-                "name": "Mons",
-                "qcode": "tag06-3",
-                "parent": "tag06"
-            },
-            {
-                "is_active": true,
-                "name": "Namur",
-                "qcode": "tag07-1",
-                "parent": "tag07"
-            },
-            {
-                "is_active": true,
-                "name": "Namur (Prov.)",
-                "qcode": "tag07"
-            },
-            {
-                "is_active": true,
-                "name": "Neufchâteau",
-                "qcode": "tag10-3",
-                "parent": "tag10"
-            },
-            {
-                "is_active": true,
-                "name": "Nivelles",
-                "qcode": "tag08-1",
-                "parent": "tag08"
-            },
-            {
-                "is_active": true,
-                "name": "No Province",
-                "qcode": "tag12"
-            },
-            {
-                "is_active": true,
-                "name": "Oost-Vlaanderen (Prov.)",
-                "qcode": "tag2"
-            },
-            {
-                "is_active": true,
-                "name": "Oudenaarde",
-                "qcode": "tag2-3",
-                "parent": "tag2"
-            },
-            {
-                "is_active": true,
-                "name": "Sport",
-                "qcode": "tag13",
-                "parent": null
-            },
-            {
-                "is_active": true,
-                "name": "Tongeren",
-                "qcode": "tag05-2",
-                "parent": "tag05"
-            },
-            {
-                "is_active": true,
-                "name": "Tournai",
-                "qcode": "tag06-2",
-                "parent": "tag06"
-            },
-            {
-                "is_active": true,
-                "name": "Turnhout",
-                "qcode": "tag4-3",
-                "parent": "tag4"
-            },
-            {
-                "is_active": true,
-                "name": "Verviers",
-                "qcode": "tag9-4",
-                "parent": "tag09"
-            },
-            {
-                "is_active": true,
-                "name": "Veurne",
-                "qcode": "tag1-4",
-                "parent": "tag1"
-            },
-            {
-                "is_active": true,
-                "name": "Vlaams-Brabant (Prov.)",
-                "qcode": "tag3"
-            },
-            {
-                "is_active": true,
-                "name": "West-Vlaanderen (Prov.)",
-                "qcode": "tag1"
+                "name": "St Catherine",
+                "qcode": "st_catherine"
             }
         ],
         "type": "manageable",
@@ -3246,12 +2852,300 @@
             "parent": {}
         },
         "selection_type": "multi selection",
-        "display_name": "Provinces and Regions",
+        "display_name": "Parishes",
         "disable_entire_category_selection": false,
         "unique_field": "qcode",
         "tags": [
             {
                 "text": "Availability Management"
+            }
+        ]
+    },
+    {
+        "_id": "brands",
+        "display_name": "Brands",
+        "type": "manageable",
+        "selection_type": "multi selection",
+        "unique_field": "qcode",
+        "schema": {
+            "name": {},
+            "qcode": {}
+        },
+        "service": {
+            "all": 1
+        },
+        "field_type": null,
+        "items": [
+            {
+                "is_active": true,
+                "name": "Gleaner",
+                "qcode": "gleaner"
+            },
+            {
+                "is_active": true,
+                "name": "Sunday Gleaner",
+                "qcode": "sunday_gleaner"
+            },
+            {
+                "is_active": true,
+                "name": "Star",
+                "qcode": "star"
+            },
+            {
+                "is_active": true,
+                "name": "Children's Own",
+                "qcode": "childrens_own"
+            },
+            {
+                "is_active": true,
+                "name": "TVJ",
+                "qcode": "tvj"
+            },
+            {
+                "is_active": true,
+                "name": "JNN",
+                "qcode": "jnn"
+            },
+            {
+                "is_active": true,
+                "name": "TVJSN",
+                "qcode": "tvjsn"
+            },
+            {
+                "is_active": true,
+                "name": "RETV",
+                "qcode": "retv"
+            },
+            {
+                "is_active": true,
+                "name": "RJR 94",
+                "qcode": "rjr_94"
+            },
+            {
+                "is_active": true,
+                "name": "FAME 95",
+                "qcode": "fame_95"
+            },
+            {
+                "is_active": true,
+                "name": "Power 106",
+                "qcode": "power_106"
+            },
+            {
+                "is_active": true,
+                "name": "HITZ 92",
+                "qcode": "hitz_92"
+            },
+            {
+                "is_active": true,
+                "name": "Music 99",
+                "qcode": "music_99"
+            },
+            {
+                "is_active": true,
+                "name": "1SpotMedia",
+                "qcode": "1spotmedia"
+            }
+        ]
+    },
+    {
+        "_id": "parish",
+        "display_name": "Parish",
+        "type": "manageable",
+        "selection_type": "multi selection",
+        "unique_field": "qcode",
+        "schema": {
+            "name": {},
+            "qcode": {}
+        },
+        "service": {
+            "all": 1
+        },
+        "field_type": null,
+        "items": [
+            {
+                "is_active": true,
+                "name": "Kingston",
+                "qcode": "kingston"
+            },
+            {
+                "is_active": true,
+                "name": "St Andrew",
+                "qcode": "st_andrew"
+            },
+            {
+                "is_active": true,
+                "name": "St Thomas",
+                "qcode": "st_thomas"
+            },
+            {
+                "is_active": true,
+                "name": "Portland",
+                "qcode": "portland"
+            },
+            {
+                "is_active": true,
+                "name": "St Mary",
+                "qcode": "st_mary"
+            },
+            {
+                "is_active": true,
+                "name": "St Ann",
+                "qcode": "st_ann"
+            },
+            {
+                "is_active": true,
+                "name": "Trelawny",
+                "qcode": "trelawny"
+            },
+            {
+                "is_active": true,
+                "name": "St James",
+                "qcode": "st_james"
+            },
+            {
+                "is_active": true,
+                "name": "Hanover",
+                "qcode": "hanover"
+            },
+            {
+                "is_active": true,
+                "name": "Westmoreland",
+                "qcode": "westmoreland"
+            },
+            {
+                "is_active": true,
+                "name": "St Elizabeth",
+                "qcode": "st_elizabeth"
+            },
+            {
+                "is_active": true,
+                "name": "Manchester",
+                "qcode": "manchester"
+            },
+            {
+                "is_active": true,
+                "name": "Clarendon",
+                "qcode": "clarendon"
+            },
+            {
+                "is_active": true,
+                "name": "St Catherine",
+                "qcode": "st_catherine"
+            }
+        ]
+    },
+    {
+        "_id": "sports",
+        "display_name": "Sports",
+        "type": "manageable",
+        "selection_type": "multi selection",
+        "unique_field": "qcode",
+        "schema": {
+            "name": {},
+            "qcode": {},
+            "parent": {}
+        },
+        "service": {
+            "all": 1
+        },
+        "field_type": null,
+        "items": [
+            {
+                "is_active": true,
+                "name": "Cricket",
+                "qcode": "cricket"
+            },
+            {
+                "is_active": true,
+                "name": "West Indies",
+                "qcode": "cricket_west_indies",
+                "parent": "cricket"
+            },
+            {
+                "is_active": true,
+                "name": "CPL",
+                "qcode": "cricket_cpl",
+                "parent": "cricket"
+            },
+            {
+                "is_active": true,
+                "name": "Test",
+                "qcode": "cricket_test",
+                "parent": "cricket"
+            },
+            {
+                "is_active": true,
+                "name": "ODI",
+                "qcode": "cricket_odi",
+                "parent": "cricket"
+            },
+            {
+                "is_active": true,
+                "name": "T20",
+                "qcode": "cricket_t20",
+                "parent": "cricket"
+            },
+            {
+                "is_active": true,
+                "name": "Football",
+                "qcode": "football"
+            },
+            {
+                "is_active": true,
+                "name": "Reggae Boyz",
+                "qcode": "football_reggae_boyz",
+                "parent": "football"
+            },
+            {
+                "is_active": true,
+                "name": "Reggae Girlz",
+                "qcode": "football_reggae_girlz",
+                "parent": "football"
+            },
+            {
+                "is_active": true,
+                "name": "JPL",
+                "qcode": "football_jpl",
+                "parent": "football"
+            },
+            {
+                "is_active": true,
+                "name": "Athletics",
+                "qcode": "athletics"
+            },
+            {
+                "is_active": true,
+                "name": "Champs",
+                "qcode": "athletics_champs",
+                "parent": "athletics"
+            },
+            {
+                "is_active": true,
+                "name": "National Trials",
+                "qcode": "athletics_national_trials",
+                "parent": "athletics"
+            },
+            {
+                "is_active": true,
+                "name": "Netball",
+                "qcode": "netball"
+            },
+            {
+                "is_active": true,
+                "name": "Sunshine Girls",
+                "qcode": "netball_sunshine_girls",
+                "parent": "netball"
+            },
+            {
+                "is_active": true,
+                "name": "Horse Racing",
+                "qcode": "horse_racing"
+            },
+            {
+                "is_active": true,
+                "name": "Other",
+                "qcode": "other"
             }
         ]
     }

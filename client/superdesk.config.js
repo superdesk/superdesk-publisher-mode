@@ -69,13 +69,12 @@ module.exports = function() {
         shortDateFormat: 'HH:mm, DD.MM.YYYY',
         shortWeekFormat: 'HH:mm, DD.MM.YYYY',
         startingDay: '1',
-        defaultTimezone: 'Europe/Prague',
+        defaultTimezone: 'America/Jamaica',
 
         editor3: { browserSpellCheck: true, },
 
         search_cvs: [
             {id: 'topics', name:'Topics', field: 'subject', list: 'topics'},
-            {id: 'language', name:'Language', field: 'language', list: 'languages'}
         ],
 
         features: {

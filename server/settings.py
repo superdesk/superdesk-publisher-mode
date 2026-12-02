@@ -72,28 +72,6 @@ HIGHCHARTS_LICENSE_EXPIRY = "Perpetual"
 DEFAULT_LANGUAGE = "en"
 LANGUAGES = [
     {"language": "en", "label": "English", "source": True, "destination": True},
-    {"language": "en-GB", "label": "English (GB)", "source": True, "destination": True},
-    {"language": "fr", "label": "French", "source": True, "destination": True},
-    {"language": "ar", "label": "Arabic", "source": True, "destination": True},
-    {"language": "de", "label": "German", "source": True, "destination": True},
-    {"language": "no", "label": "Norwegian", "source": True, "destination": True},
-    {"language": "pt-PT", "label": "Portugese", "source": True, "destination": True},
-    {
-        "language": "pt-BR",
-        "label": "Portugese (Brazil)",
-        "source": True,
-        "destination": True,
-    },
-    {
-        "language": "zh-Hans",
-        "label": "Chinese (分类)",
-        "source": True,
-        "destination": True,
-    },
-    {"language": "dk", "label": "Danish", "source": True, "destination": True},
-    {"language": "es", "label": "Spanish", "source": True, "destination": True},
-    {"language": "se", "label": "Swedish", "source": True, "destination": True},
-    {"language": "cz", "label": "Czech", "source": True, "destination": True},
 ]
 
 GENERATE_SHORT_GUID = True
@@ -145,9 +123,9 @@ DISALLOWED_CHARACTERS = [
 ]
 
 # This value gets injected into NewsML 1.2 and G2 output documents.
-NEWSML_PROVIDER_ID = "sourcefabric.org"
-ORGANIZATION_NAME = env("ORGANIZATION_NAME", "Sourcefabric")
-ORGANIZATION_NAME_ABBREVIATION = env("ORGANIZATION_NAME_ABBREVIATION", "SoFab")
+NEWSML_PROVIDER_ID = "rjrgleaner.com"
+ORGANIZATION_NAME = env("ORGANIZATION_NAME", "RJRGLEANER Communications Group")
+ORGANIZATION_NAME_ABBREVIATION = env("ORGANIZATION_NAME_ABBREVIATION", "RJRGleaner")
 
 SCHEMA = {
     "picture": {
@@ -218,7 +196,7 @@ VALIDATOR_MEDIA_METADATA = {
 NINJS_PLACE_EXTENDED = True
 PUBLISH_ASSOCIATED_ITEMS = True
 
-DEFAULT_TIMEZONE = "Europe/Prague"
+DEFAULT_TIMEZONE = "America/Jamaica"
 
 ARCHIVE_AUTOCOMPLETE = True
 ARCHIVE_AUTOCOMPLETE_DAYS = 2
