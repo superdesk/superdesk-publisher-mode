@@ -41,7 +41,7 @@ asgiref==3.12.1
     # via superdesk-core
 attrs==26.1.0
     # via aiohttp
-authlib==1.4.1
+authlib==1.9.1
     # via superdesk-core
 babel==2.18.0
     # via quart-babel
@@ -112,18 +112,19 @@ croniter==6.0.0
 cryptography==50.0.0
     # via
     #   authlib
+    #   joserfc
     #   jwcrypto
 deepdiff==9.1.0
     # via superdesk-planning
 dnspython==2.9.2
     # via pymongo
-draftjs-exporter[lxml]==5.2.0
+draftjs-exporter[lxml]==7.3.1
     # via superdesk-core
 elasticsearch[async]==7.17.13
     # via
     #   eve-elastic
     #   superdesk-core
-eve @ git+https://github.com/superdesk/eve@1cc21d9f831479642abd6d060c836b01ff8f0472
+eve @ git+https://github.com/superdesk/eve@3a995df1dae5e950fab7f5151657d5f0af458355
     # via superdesk-core
 eve-elastic @ git+https://github.com/superdesk/eve-elastic@8d1c3c4818a39f3e35037fc4ca723041285da80f
     # via superdesk-core
@@ -181,6 +182,8 @@ jmespath==1.1.0
     #   aiobotocore
     #   boto3
     #   botocore
+joserfc==1.8.0
+    # via authlib
 jwcrypto==1.5.8
     # via
     #   flask-oidc-ex
